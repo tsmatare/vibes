@@ -1,5 +1,6 @@
 <h2>Vibes - A series of heavily AI assisted low-stakes, personal software.</h2>
 
+code to be added later 
 <h4>Preamble</h4>
 
 Call me old fashioned, but for serious development I prefer the Copilot tab complete method + AI chats. Perhaps this is because I am still a budding software developer but I feel uncomfortable when I don't understand my code and it leaves me feeling empty. Copilot autocomplete feels like the perfect compromise, it's not entirely handwritten but I can still understand everything I'm doing and steer my code as I please. 
